@@ -1,0 +1,33 @@
+.place-holder{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: start;
+    margin-top:100px;
+}
+.details-left{
+    width: 100%;
+    max-width: max(30%,500px);
+}
+.details-head{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 50px;
+} 
+.details-left input{
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+    outline-color: tomato;
+}
+.multi-input{
+    display: flex;
+    gap: 20px; 
+}
+.place-holder-right{
+    width: 100%;
+    max-width: max(40%,500px);
+}
+    

@@ -1,0 +1,39 @@
+.header{
+    background-image: url("/header_img.png");
+    background-repeat: no-repeat;
+    position: relative;
+    height: 34vw;
+    margin: 34px auto;
+    background-size: contain;
+}
+.header-container{
+    flex-direction: column;
+    display: flex;
+    align-items: start;
+    position: absolute;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 6%;
+}
+.header-heading{
+    color: aliceblue;
+    font-size: 3.5vw;
+    font-weight: 600;
+}
+.header-para{
+    color: aliceblue;
+    font-size: 1.2vw;
+}
+
+.header-button{
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 0.8vw 1.5vw;
+    font-size: 1.0vw;
+    border-radius: 1.5vw;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 200;
+}

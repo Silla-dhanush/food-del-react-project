@@ -1,0 +1,15 @@
+.app-download{
+    padding-top: 100px;
+    text-align: center;
+}
+.app-download-images{
+    padding-top: 30px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+}
+.app-download-heading{
+    font-size: 30px;
+    font-weight: bold;
+}
